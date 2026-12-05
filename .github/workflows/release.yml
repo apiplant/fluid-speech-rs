@@ -126,6 +126,8 @@ jobs:
 
       - name: Build
         env:
+          # .cargo/config.toml selects CUDA 13 for Arch; this container has CUDA 12.1.
+          CUDARC_CUDA_VERSION: "12000"
           # The runner has no GPU, so candle's build script can't query nvidia-smi for
           # the compute capability - pin one explicitly (75 = Turing and newer;
           # f16, the default dtype on CUDA, works there).
