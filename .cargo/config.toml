@@ -1,0 +1,4 @@
+[env]
+# candle-core's cudarc 0.17 supports the CUDA 13.0 ABI selector, which is
+# compatible with Arch's CUDA 13.5 toolkit and libcublas.so.13.
+CUDARC_CUDA_VERSION = { value = "13000", force = false }
